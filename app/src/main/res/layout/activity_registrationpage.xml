@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Registrationpage"
+    android:background="#ffffff"
+    tools:ignore="MissingPrefix">
+
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/registration_page"
+        android:layout_margin="50dp"
+        android:textSize="23sp"
+        android:layout_centerHorizontal="true"/>
+
+    <EditText
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autofillHints="name"
+        android:inputType="text"
+        android:ems="10"
+        android:hint="@string/entername"
+        android:id="@+id/etName"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/textView"
+        />
+
+    <EditText
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autofillHints="email address"
+        android:inputType="textEmailAddress"
+        android:ems="10"
+        android:id="@+id/etEmail"
+        android:hint="@string/your_email"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/etName"/>
+
+    <EditText
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autofillHints="your password"
+        android:inputType="textPassword"
+        android:ems="10"
+        android:id="@+id/etPassword"
+        android:hint="@string/enter_password"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/etEmail"/>
+
+    <EditText
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autofillHints="confirm password"
+        android:inputType="text"
+        android:ems="10"
+        android:hint="@string/confirm_password"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/myPass"
+        android:layout_below="@id/etPassword"/>
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/myPass"
+        android:text="@string/register"
+        android:id="@+id/regbutton"
+        android:layout_marginTop="99dp"
+        android:layout_centerHorizontal="true"/>
+
+
+</RelativeLayout>
